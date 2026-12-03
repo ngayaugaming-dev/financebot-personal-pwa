@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Finance Bot Personal V2",
+  "short_name": "Finance Bot",
+  "description": "Akses aplikasi Finance Bot Personal V2",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Akses Finance Bot Personal V2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Finance Bot">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <title>Finance Bot Personal V2</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 24px; color: #eef2ff; background: radial-gradient(ellipse at top, #24334d 0%, #101827 55%, #090e18 100%); }
+    main { width: min(100%, 440px); text-align: center; }
+    .logo { width: 88px; height: 88px; margin: 0 auto 22px; }
+    h1 { margin: 0 0 10px; font-size: clamp(25px, 6vw, 32px); letter-spacing: -.6px; }
+    p { margin: 0 auto 28px; max-width: 34ch; color: #b9c4d8; line-height: 1.6; }
+    a { display: block; padding: 16px 22px; border-radius: 14px; background: #2f80ed; color: white; text-decoration: none; font-weight: 700; box-shadow: 0 10px 28px #0005; }
+    a:active { transform: scale(.99); }
+    small { display: block; margin-top: 18px; color: #8f9bb0; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="./icons/icon.svg" alt="Finance Bot" width="88" height="88">
+    <h1>Finance Bot Personal V2</h1>
+    <p>Kelola dan pantau keuangan pribadi melalui aplikasi Finance Bot.</p>
+    <a href="https://script.google.com/macros/s/AKfycbwn6EszHAIQ4DLccl7nyZ20K5joOsr8vRSymJlKaFSBgX4IWZIOTZWOBFWIyoBTaRX5ng/exec" target="_blank" rel="noopener">Buka Finance Bot</a>
+    <small>Data dan transaksi tetap tersimpan di Google Sheets melalui aplikasi utama.</small>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js").catch((error) => {
+          console.error("Service worker gagal didaftarkan:", error);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
